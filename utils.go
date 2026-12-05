@@ -43,6 +43,7 @@ func ReadInputFile(path string) []string {
 func Atoi(s string) int {
 	num, err := strconv.Atoi(s)
 	if err != nil {
+		panic(err)
 		log.Fatalf("cannot convert %v to int: %v", s, err)
 	}
 	return num
